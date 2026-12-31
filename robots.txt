@@ -3,4 +3,4 @@ Allow: /
 
 Sitemap: https://msalah3003-blip.github.io/qasas-al-anbiya/sitemap.xml
 # 2026-12-31: الصفحة الرئيسية `index.html` عليها `meta robots = noindex,follow` (سطر ٤) بقصد.
-# الزحف مسموح (Allow: /) والسايت ماب مذكور تحت عشان الاكتشاف — المنع في الميتا مش هنا.
+# الزحف مسموح (Allow: /) والسايت ماب مذكور فوقه عشان الاكتشاف — المنع في الميتا مش هنا.
